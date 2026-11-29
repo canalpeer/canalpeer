@@ -1,5 +1,10 @@
 # What's new in CanalPeer
 
+## 1.8.1 (2026-11-29)
+
+- Much less battery and processor use while a channel plays: the app was doing internal cleanup work over a hundred times a second for no reason. Phones and TV boxes should run cooler.
+- iPhone: the app catches up with Android. Recent channels on the home screen, settings with the built-in VPN, the app in your language, movies with a progress bar, audio track choice, and a button to send the channel to a TV that has CanalPeer.
+
 ## 1.8.0 (2026-11-29)
 
 - Android TV: send the link from your phone. The home screen now shows a QR code: scan it with your phone, type or paste the link on the page that opens, and the TV plays it. The phone and the TV must be on the same Wi-Fi.
