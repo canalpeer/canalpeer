@@ -1,5 +1,11 @@
 # What's new in CanalPeer
 
+## 1.8.0 (2026-11-29)
+
+- Android TV: send the link from your phone. The home screen now shows a QR code: scan it with your phone, type or paste the link on the page that opens, and the TV plays it. The phone and the TV must be on the same Wi-Fi.
+- Android: if the device's video decoder stops responding, CanalPeer now tells you to restart the device instead of staying on "Loading…" forever.
+- The list of recent channels now keeps 50 channels instead of 20.
+
 ## 1.7.0 (2026-11-26)
 
 - Built-in VPN: it no longer gets stuck after the app has been open for a long time or the device has been asleep. CanalPeer checks the connection before using it and reconnects by itself.
