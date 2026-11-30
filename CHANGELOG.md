@@ -1,5 +1,9 @@
 # What's new in CanalPeer
 
+## 1.8.2 (2026-11-30)
+
+- Android: the message "The device's video decoder is not responding" no longer appears by mistake while the channel plays fine. It was a false alarm, more frequent on modest devices.
+
 ## 1.8.1 (2026-11-29)
 
 - Much less battery and processor use while a channel plays: the app was doing internal cleanup work over a hundred times a second for no reason. Phones and TV boxes should run cooler.
