@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
-  "windows": "https://github.com/pineda89/canalpeer/releases/download/v1.8.1/CanalPeer-1.8.1-windows-x64.zip",
-  "windowsExe": "https://github.com/pineda89/canalpeer/releases/download/v1.8.1/CanalPeer-1.8.1-windows-x64.exe",
-  "mac": "https://github.com/pineda89/canalpeer/releases/download/v1.8.1/CanalPeer-1.8.1-mac.zip",
-  "linuxX64": "https://github.com/pineda89/canalpeer/releases/download/v1.8.1/CanalPeer-1.8.1-linux-x64.tar.gz",
-  "linuxArm64": "https://github.com/pineda89/canalpeer/releases/download/v1.8.1/CanalPeer-1.8.1-linux-arm64.tar.gz",
-  "sig": {"windows": "yorG71yDeCtF0yonPh4Hr03fUvoqymx2e+rf0TIfyKcZVUqHRxXtD3OKwVhlwltr2OhbEkgEcs/quS7npM4ECA==", "mac": "T8OrPLdhn7HQEnwJ1Bl1V33iagnzNhrHIUqUOAV+8Ijmc9cyn46cpMQd4BGth/VKAncEohcqEquhuVRU9hsRCw==", "linuxX64": "GeSeKWkiVMo3Ds13U1Ctbd4buacmm4S6FvRQn1oULZKd+eaCNFh7mv62kZdN35J3bbcdnqvIA7FKo0O82ERTAw==", "linuxArm64": "xM3/af4RK9al55TH2RZDp/c1Q/TmNRNz5n39+HZSCb0jLq09o1vaeoPy2wzznt7zjBQGn/WgqxI9uNDI6yaAAQ=="}
+  "version": "1.8.2",
+  "windows": "https://github.com/pineda89/canalpeer/releases/download/v1.8.2/CanalPeer-1.8.2-windows-x64.zip",
+  "windowsExe": "https://github.com/pineda89/canalpeer/releases/download/v1.8.2/CanalPeer-1.8.2-windows-x64.exe",
+  "mac": "https://github.com/pineda89/canalpeer/releases/download/v1.8.2/CanalPeer-1.8.2-mac.zip",
+  "linuxX64": "https://github.com/pineda89/canalpeer/releases/download/v1.8.2/CanalPeer-1.8.2-linux-x64.tar.gz",
+  "linuxArm64": "https://github.com/pineda89/canalpeer/releases/download/v1.8.2/CanalPeer-1.8.2-linux-arm64.tar.gz",
+  "sig": {"windows": "kiN5PEgrZjyxYIth63LsF4Uokceqma3dLXMiluZFHjQ+4Pw8aGWhCTNcU9eB78Ce5EzENn9aZlBpuCaIGR8CCQ==", "mac": "BiHJlYgIIdlitF01ngWAR+ZpqdU0utjLIOGE920zHEorwaELrxDfgF15M3fG/yzpHcTfcDgPq9xPQ2m5I9yiAQ==", "linuxX64": "MXq+6EnhxrV7M0Qlf51zXmzRMpoOG+/nMUt8edmM+U5MMA3zpOppWeenJX6rnAQtPTsCBKOQE2QSaXViPDs5Cw==", "linuxArm64": "vZzQhgEVdEeQ6GAhRbJEfKmbMg+TKj5KfphMmlZ5jr7sA9wDd+dwgWEF8FGXwzssR20KqAznwq0Sa6tFUlm7Cw=="}
 }
