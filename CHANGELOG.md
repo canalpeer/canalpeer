@@ -1,5 +1,13 @@
 # What's new in CanalPeer
 
+## 1.9.0 (2026-12-07)
+
+- Android: new "Engine for other apps" setting. Turn it on and list players such as OTT Navigator can play AceStream channels through CanalPeer, with links like http://127.0.0.1:6878/ace/getstream?id=…, without the official AceStream app. It keeps working in the background and uses CanalPeer's built-in VPN when needed. It is off by default.
+- Windows, Mac and Linux: the same "Engine for other apps" setting, in the settings of the home window. While CanalPeer is open, programs such as VLC or Kodi can play AceStream channels through it at 127.0.0.1:6878.
+- Android: OTT Navigator can now open acestream:// channels with CanalPeer. Before, it only offered the official app.
+- Android TV: the recent channels are back on the home screen. The QR code had pushed them below the edge of the screen; it is now on the left side.
+- Windows, Mac and Linux: on Linux and Steam Deck, CanalPeer now finds the mpv player installed from Flathub (the Discover store).
+
 ## 1.8.2 (2026-11-30)
 
 - Android: the message "The device's video decoder is not responding" no longer appears by mistake while the channel plays fine. It was a false alarm, more frequent on modest devices.
