@@ -1,5 +1,18 @@
 # What's new in CanalPeer
 
+## 2.0.0 (2026-12-21)
+
+- Channel lists: add .m3u lists by link and browse them by list and group, with logos, viewers per channel, search, recent channels and Live (the most watched now). Lists update on their own and keep working when their link is down. Refresh, edit or delete them in Manage lists.
+- Change channel without leaving the video: Up/Down on the remote, swipe on the phone, arrows on the computer. OK or Back opens the guide on the current channel.
+- Android TV: send a list link from the phone by scanning the code.
+- Subtitles: a button next to the audio one when the channel has them. Off by default.
+- Computer: the channel plays small next to the guide; choose it again for full screen.
+- Every tracker of a channel is now used, so more channels find viewers and play.
+- A channel whose broadcast stops shows "Broadcast stopped" and no longer switches the app to WARP.
+- Shorter texts throughout the app.
+- New "Upload speed" setting: a slider from None to Unlimited (0.5, 1, 3 or 5 Mbps in between) that limits how much you share with other viewers. Handy on slow connections. It is Unlimited by default.
+- The VPN (WARP) now connects much faster when some of its servers don't answer.
+
 ## 1.9.0 (2026-12-07)
 
 - Android: new "Engine for other apps" setting. Turn it on and list players such as OTT Navigator can play AceStream channels through CanalPeer, with links like http://127.0.0.1:6878/ace/getstream?id=…, without the official AceStream app. It keeps working in the background and uses CanalPeer's built-in VPN when needed. It is off by default.
