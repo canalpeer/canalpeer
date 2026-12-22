@@ -1,5 +1,11 @@
 # What's new in CanalPeer
 
+## 2.1.1 (2026-12-22)
+
+- Channel lists update on their own when you open the app if more than 1 hour has passed (it was 12). On iPhone and Android, also when you come back to the app.
+- Android TV: OK on the remote now shows the buttons (pause, picture format, settings) with the channel full screen. Press OK again, or Back when the buttons are hidden, to open the channels.
+- Android TV: the buttons no longer vanish at once when you resume with the remote's pause key, and they also show after opening the channels.
+
 ## 2.1.0 (2026-12-22)
 
 - Android: a picture format button with Fit, Fill (crops the edges) and Stretch, to use the whole screen. On a phone it shows sideways; on a TV, next to the guide's small picture or with the MENU key. Fill can also crop low subtitles.
