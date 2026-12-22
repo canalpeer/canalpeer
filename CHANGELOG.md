@@ -1,5 +1,12 @@
 # What's new in CanalPeer
 
+## 2.1.0 (2026-12-22)
+
+- Android: a picture format button with Fit, Fill (crops the edges) and Stretch, to use the whole screen. On a phone it shows sideways; on a TV, next to the guide's small picture or with the MENU key. Fill can also crop low subtitles.
+- iPhone: a picture format button with Fit, Fill (crops the edges) and Stretch, to use the whole screen. It shows with the phone sideways. Fill can also crop low subtitles.
+- iPhone: picture in picture. Leave the app and the channel goes on in a small window; closing it or locking the phone stops the channel. Subtitles do not show in the small window.
+- iPhone: the app is about half the size to download.
+
 ## 2.0.0 (2026-12-21)
 
 - Channel lists: add .m3u lists by link and browse them by list and group, with logos, viewers per channel, search, recent channels and Live (the most watched now). Lists update on their own and keep working when their link is down. Refresh, edit or delete them in Manage lists.
