@@ -1,9 +1,9 @@
 {
-  "version": "2.1.1",
-  "windows": "https://github.com/pineda89/canalpeer/releases/download/v2.1.1/CanalPeer-2.1.1-windows-x64.zip",
-  "windowsExe": "https://github.com/pineda89/canalpeer/releases/download/v2.1.1/CanalPeer-2.1.1-windows-x64.exe",
-  "mac": "https://github.com/pineda89/canalpeer/releases/download/v2.1.1/CanalPeer-2.1.1-mac.zip",
-  "linuxX64": "https://github.com/pineda89/canalpeer/releases/download/v2.1.1/CanalPeer-2.1.1-linux-x64.tar.gz",
-  "linuxArm64": "https://github.com/pineda89/canalpeer/releases/download/v2.1.1/CanalPeer-2.1.1-linux-arm64.tar.gz",
-  "sig": {"windows": "MIYQ/uLlIQD4F9AHVbSjcKlS/KiI0KHyqQNdsNQVSCLPPmLMW2VykDWwIDWCMfP2miEbUNbHfHoEqYtmjX5UCA==", "mac": "ZVb3J0clLAGTCPsJqrOSolcIyUnUDNH9GjPRVamEFiHH5Xs2l45ls6RsEa+ZiTkITSGIuxN6ZTZNfO+qDgcSAg==", "linuxX64": "R5OgBT3CtNnCHKn+HRf/Vy6PBEPVDxDysLnibDmO+kgtLzIsVofHuL/KwG/EXlutqhfo+pypn0i7d5g6M1mBAg==", "linuxArm64": "/Z0h6rOW2XpnqKgDObDR5DdCjMBcjSkYModDl2FTf0oaqoxc+ryJ1K9/LDlhK+jh+bQtgO+2Z98S01ao4jGRDA=="}
+  "version": "2.1.2",
+  "windows": "https://github.com/pineda89/canalpeer/releases/download/v2.1.2/CanalPeer-2.1.2-windows-x64.zip",
+  "windowsExe": "https://github.com/pineda89/canalpeer/releases/download/v2.1.2/CanalPeer-2.1.2-windows-x64.exe",
+  "mac": "https://github.com/pineda89/canalpeer/releases/download/v2.1.2/CanalPeer-2.1.2-mac.zip",
+  "linuxX64": "https://github.com/pineda89/canalpeer/releases/download/v2.1.2/CanalPeer-2.1.2-linux-x64.tar.gz",
+  "linuxArm64": "https://github.com/pineda89/canalpeer/releases/download/v2.1.2/CanalPeer-2.1.2-linux-arm64.tar.gz",
+  "sig": {"windows": "wUMbJJfS+HQvQlyIsIuZRPW3AG/Z8VmopmbLKrJLj2EHjiSBTbwKtLbQA1v5mhPvKbQPTjKslyp4REtDYlbvAA==", "mac": "bnHZGyy+y6xc8B7N9YgNIsbtF9FX3FWnfbYmQa2V07zMUt2Fmma4KgPmbnU1rtdu3Sja01cLl3zXFqzn/dvRDw==", "linuxX64": "dPvkDotCnDDNSzSB0JpckHB29yMP84slBfbjrIPZgNxfIR9bcra78z1bIxtpkaTYypSpxjWgRS2AQolliS6EBA==", "linuxArm64": "61pKqEqgaYRP77v2kI8tB071lSyqEomSZPPOynrHpQWKrO0IrQXZImf2QHeOZ1ZUvMMOevQJaGKcs3nvmvkXAQ=="}
 }
