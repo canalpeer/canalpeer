@@ -1,5 +1,15 @@
 # What's new in CanalPeer
 
+## 2.1.2 (2026-12-27)
+
+- A "Full screen" button by the small video. Choosing the channel twice still works.
+- Choosing a channel that failed tries it again.
+- A channel list link pasted in Open link opens Add list.
+- Shorter, more precise messages.
+- Android: the new version notice also shows with the video small.
+- Android: Settings scrolls to the last option.
+- Android TV: fixes for moving through the guide and Manage lists with the remote.
+
 ## 2.1.1 (2026-12-22)
 
 - Channel lists update on their own when you open the app if more than 1 hour has passed (it was 12). On iPhone and Android, also when you come back to the app.
